@@ -141,8 +141,6 @@ Result: the echo was confirmed working on the bench on October 10, 2026.
 images/               Simulink screenshots used in this README
 apps-implausibility/
   ADC_k3.slx          V3 model (APPS logic in standard Simulink blocks)
-  v1-matlab-function/
-    apps_logic.m      V1 logic as a MATLAB Function (reference)
   test-notes/         Raw bench test notes (V2, V3), as written in the lab
 can-echo/
   FlexConnect_IMU_k3.slx   Echo model
