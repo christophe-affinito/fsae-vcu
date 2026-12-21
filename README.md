@@ -129,7 +129,7 @@ Result: the echo was confirmed working on the bench on October 10, 2026.
 | Version | Change |
 |---|---|
 | CAN echo | One version: working on the third build-and-test iteration |
-| APPS V1 | Logic written as a MATLAB Function (`apps_logic.m`). Bench test: two separate supplies couldn't move together and caused false mismatches, so I chained the supply channels in series. |
+| APPS V1 | Logic written as a MATLAB Function. Bench test: two separate supplies couldn't move together and caused false mismatches, so I chained the supply channels in series. |
 | APPS V2 | Logic rebuilt from standard Simulink blocks. Passed all 13 bench tests, 40 ms latch time. |
 | APPS V3 | Calibration updated for the selected sensor (channel 2 at half the slope of channel 1). Ramp, open-wire, and short-to-supply tests passed. |
 
